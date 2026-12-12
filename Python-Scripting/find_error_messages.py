@@ -2,7 +2,7 @@
 # script to read the jenkins log file, search for the word ERROR and print all the lines
 # containing ERROR  
 
-log_file = "application.log"
+log_file = "pipeline.log"
 
 with open(log_file, "r") as file:
     for line in file:

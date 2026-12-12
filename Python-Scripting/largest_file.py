@@ -23,6 +23,7 @@ for file in files:
         if file_size > largest_size:
             largest_size = file_size
             largest_file = file
+            
 print("Largest file:", largest_file)
 print("File size:", largest_size, "bytes")
 
